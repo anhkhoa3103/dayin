@@ -54,8 +54,9 @@ export default function Header({ overHero = false }) {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-3 md:gap-5">
-          <LanguageSwitch className="hidden md:flex" />
+        <div className="flex items-center gap-2 sm:gap-3 md:gap-5">
+          {/* Always visible: switching language should not need the drawer. */}
+          <LanguageSwitch />
           {directions && (
             <Button href={directions} icon={MapPin} size="sm" className="hidden sm:inline-flex">
               {t('nav.directions')}

@@ -19,7 +19,7 @@ export default function LanguageSwitch({ className = '' }) {
             aria-pressed={lang === code}
             aria-label={t(`lang.${code}Full`)}
             onClick={() => setLang(code)}
-            className={`rounded px-1.5 py-1 text-sm font-semibold transition-colors ${
+            className={`rounded px-2 py-2 text-sm font-semibold transition-colors md:px-1.5 md:py-1 ${
               lang === code
                 ? 'text-dayin-cream underline decoration-dayin-lantern decoration-2 underline-offset-4'
                 : 'text-dayin-cream/80 hover:text-dayin-cream'

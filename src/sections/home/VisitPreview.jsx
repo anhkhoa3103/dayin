@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, MapPin } from 'lucide-react';
 import { useLang } from '@/i18n/context';
 import { ROUTES } from '@/constants/routes';
+import { embedMapUrl } from '@/utils/mapsUrl';
 import { IMAGES } from '@/utils/assets';
 import pick from '@/utils/pick';
 import Container from '@/components/ui/Container';
@@ -65,6 +66,21 @@ export default function VisitPreview({ site }) {
             <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </Link>
         </div>
+      </Container>
+
+      {/* Map right under "ghé quán", so the address and the way there sit together. */}
+      <Container className="mt-12 md:mt-16">
+        <Reveal>
+          <WindowFrame aspectClassName="aspect-[4/3] sm:aspect-video lg:aspect-[21/9]">
+            <iframe
+              title={t('visit.mapTitle')}
+              src={embedMapUrl(site.lat, site.lng)}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="h-full w-full border-0"
+            />
+          </WindowFrame>
+        </Reveal>
       </Container>
     </section>
   );

@@ -6,7 +6,6 @@ import { NAV_ITEMS, ROUTES } from '@/constants/routes';
 import useFocusTrap from '@/hooks/useFocusTrap';
 import Logo from '@/components/brand/Logo';
 import Button from '@/components/ui/Button';
-import LanguageSwitch from './LanguageSwitch';
 
 /** Full-screen green drawer for small screens. Esc / close button / link click closes it. */
 export default function MobileNav({ id, open, onClose, directionsHref }) {
@@ -58,14 +57,13 @@ export default function MobileNav({ id, open, onClose, directionsHref }) {
           ))}
         </ul>
       </nav>
-      <div className="flex items-center justify-between gap-4 px-8 pb-10">
-        <LanguageSwitch />
-        {directionsHref && (
+      {directionsHref && (
+        <div className="px-8 pb-10">
           <Button href={directionsHref} icon={MapPin} size="sm">
             {t('nav.directions')}
           </Button>
-        )}
-      </div>
+        </div>
+      )}
     </div>
   );
 }
