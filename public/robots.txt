@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /styleguide
+
+# TODO: replace the domain once the site has one (see README › Giả định)
+Sitemap: https://dayincafe.example/sitemap.xml

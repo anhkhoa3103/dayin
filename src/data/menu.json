@@ -1,0 +1,767 @@
+{
+  "categories": [
+    {
+      "id": "matcha",
+      "name": {
+        "vi": "Matcha Daily Menu",
+        "en": "Matcha Daily Menu"
+      }
+    },
+    {
+      "id": "ceremonial",
+      "name": {
+        "vi": "Ceremonial Grade",
+        "en": "Ceremonial Grade"
+      },
+      "note": {
+        "vi": "không dùng chất tạo ngọt · phục vụ trong chawan",
+        "en": "no sweeteners · served in a chawan"
+      }
+    },
+    {
+      "id": "coffee",
+      "name": {
+        "vi": "Coffee",
+        "en": "Coffee"
+      }
+    },
+    {
+      "id": "tea",
+      "name": {
+        "vi": "Tea",
+        "en": "Tea"
+      }
+    },
+    {
+      "id": "cold-brew",
+      "name": {
+        "vi": "Cold Brew",
+        "en": "Cold Brew"
+      }
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "vi": "Chocolate",
+        "en": "Chocolate"
+      }
+    },
+    {
+      "id": "kombucha",
+      "name": {
+        "vi": "Kombucha",
+        "en": "Kombucha"
+      }
+    },
+    {
+      "id": "bakes-brunch",
+      "name": {
+        "vi": "Bakes & Brunch",
+        "en": "Bakes & Brunch"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "matcha-latte",
+      "category": "matcha",
+      "name": "Matcha Latte (Basic)",
+      "subtitle": "Sữa Meiji / Sữa hạt",
+      "description": {
+        "vi": "bột matcha đánh với nước ấm, đậm vị trà, cùng sữa tươi (02 lựa chọn sữa)",
+        "en": "matcha whisked with warm water for a deeper tea flavour, with fresh milk (2 milk options)"
+      },
+      "price": 70000,
+      "image": "/images/matchalatte.jpg",
+      "tags": ["signature", "mood"],
+      "sample": false
+    },
+    {
+      "id": "matcha-latte-coldwhisk",
+      "category": "matcha",
+      "name": "Matcha Latte (Coldwhisk)",
+      "subtitle": "Sữa Meiji / Sữa hạt",
+      "description": {
+        "vi": "bột matcha đánh trực tiếp với sữa (02 lựa chọn sữa)",
+        "en": "matcha whisked straight into the milk (2 milk options)"
+      },
+      "price": 70000,
+      "image": "/images/matchalattecoldwhisk.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "matcha-coco",
+      "category": "matcha",
+      "name": "Matcha Coco",
+      "subtitle": null,
+      "description": {
+        "vi": "matcha coldwhisk với sữa hạt và nước dừa xiêm tươi",
+        "en": "cold-whisked matcha with nut milk and fresh coconut water"
+      },
+      "price": 75000,
+      "image": "/images/matchaclearcoco.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "matcha-coco-foam",
+      "category": "matcha",
+      "name": "Matcha Coco Foam",
+      "subtitle": null,
+      "description": {
+        "vi": "bột matcha được đánh bông, dùng kèm nước dừa tươi",
+        "en": "whipped matcha foam over fresh coconut water"
+      },
+      "price": 75000,
+      "image": "/images/menu/matcha-coco-foam.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "matcha-latte-creamcheese",
+      "category": "matcha",
+      "name": "Matcha Latte Creamcheese",
+      "subtitle": null,
+      "description": {
+        "vi": "bột matcha đánh với nước ấm, thêm lớp kem béo ngậy",
+        "en": "matcha whisked with warm water, topped with a rich cream layer"
+      },
+      "price": 75000,
+      "image": "/images/menu/matcha-latte-creamcheese.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "matcha-strawberry",
+      "category": "matcha",
+      "name": "Matcha Dâu",
+      "subtitle": "Strawberry Matcha",
+      "description": {
+        "vi": "matcha latte kèm mứt dâu, thiên vị chua béo",
+        "en": "matcha latte with strawberry jam, tangy and creamy"
+      },
+      "price": 75000,
+      "image": "/images/matchastrawberry.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "matcha-red-bean",
+      "category": "matcha",
+      "name": "Matcha Creamy Đậu Đỏ",
+      "subtitle": "Creamy Red Bean Matcha",
+      "description": {
+        "vi": "matcha latte kèm lớp sốt đậu đỏ Hàn Quốc, thiên vị béo ngậy",
+        "en": "matcha latte with Korean red bean sauce, rich and creamy"
+      },
+      "price": 75000,
+      "image": "/images/menu/matcha-red-bean.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "matcha-sugarcane",
+      "category": "matcha",
+      "name": "Matcha Mía (Mía Cha)",
+      "subtitle": "Sugarcane Matcha",
+      "description": {
+        "vi": "matcha đánh với nước ấm, độ ngọt được tạo nên từ nước mía thanh mát",
+        "en": "matcha whisked with warm water, sweetened with fresh sugarcane juice"
+      },
+      "price": 75000,
+      "image": "/images/menu/matcha-sugarcane.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "ceremonial-koicha",
+      "category": "ceremonial",
+      "name": "Koicha",
+      "subtitle": null,
+      "description": null,
+      "price": 139000,
+      "image": "/images/menu/ceremonial-koicha.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "ceremonial-usucha",
+      "category": "ceremonial",
+      "name": "Usucha",
+      "subtitle": "“trà mỏng”",
+      "description": null,
+      "price": 139000,
+      "image": "/images/menu/ceremonial-usucha.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "ceremonial-coldwhisk",
+      "category": "ceremonial",
+      "name": "Coldwhisk",
+      "subtitle": null,
+      "description": null,
+      "price": 129000,
+      "image": "/images/menu/ceremonial-coldwhisk.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "ceremonial-latte",
+      "category": "ceremonial",
+      "name": "Matcha Latte",
+      "subtitle": null,
+      "description": null,
+      "price": 129000,
+      "image": "/images/menu/ceremonial-latte.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "day-in-special",
+      "category": "coffee",
+      "name": "Day In Special",
+      "subtitle": null,
+      "description": {
+        "vi": "cafe sữa tươi đặc biệt từ day·in",
+        "en": "day·in's special fresh-milk coffee"
+      },
+      "price": 65000,
+      "image": "/images/menu/day-in-special.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "cafe-dua",
+      "category": "coffee",
+      "name": "Cafe Dừa",
+      "subtitle": "Coconut Coffee",
+      "description": null,
+      "price": 60000,
+      "image": "/images/menu/cafe-dua.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "caramel-macchiato",
+      "category": "coffee",
+      "name": "Caramel Macchiato",
+      "subtitle": null,
+      "description": null,
+      "price": 60000,
+      "image": "/images/menu/caramel-macchiato.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "bac-xiu",
+      "category": "coffee",
+      "name": "Bạc Xỉu",
+      "subtitle": null,
+      "description": null,
+      "price": 55000,
+      "image": "/images/menu/bac-xiu.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "cafe-den",
+      "category": "coffee",
+      "name": "Cafe Đen",
+      "subtitle": "Black Coffee",
+      "description": null,
+      "price": 50000,
+      "image": "/images/menu/cafe-den.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "cafe-sua",
+      "category": "coffee",
+      "name": "Cafe Sữa",
+      "subtitle": "Milk Coffee",
+      "description": null,
+      "price": 50000,
+      "image": "/images/menu/cafe-sua.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "espresso",
+      "category": "coffee",
+      "name": "Espresso",
+      "subtitle": null,
+      "description": null,
+      "price": 55000,
+      "image": "/images/menu/espresso.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "americano",
+      "category": "coffee",
+      "name": "Americano",
+      "subtitle": null,
+      "description": null,
+      "price": 55000,
+      "image": "/images/menu/americano.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "latte",
+      "category": "coffee",
+      "name": "Latte Hot/Cold",
+      "subtitle": null,
+      "description": null,
+      "price": 60000,
+      "image": "/images/menu/latte.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "mixnut-coffee",
+      "category": "coffee",
+      "name": "Mixnut Coffee",
+      "subtitle": null,
+      "description": {
+        "vi": "cà phê cùng sữa hạt rang, béo bùi thơm lâu",
+        "en": "coffee with roasted mixed-nut milk, rich and nutty"
+      },
+      "price": 65000,
+      "image": "/images/mixnut.png",
+      "tags": ["mood"],
+      "sample": true
+    },
+    {
+      "id": "tra-man-o-mai",
+      "category": "tea",
+      "name": "Trà mận ô mai",
+      "subtitle": "Salted Plum Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-man-o-mai.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "tra-quyt-hoa-nhai",
+      "category": "tea",
+      "name": "Trà quýt hoa nhài",
+      "subtitle": "Tangerine Jasmine Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-quyt-hoa-nhai.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-tao-le",
+      "category": "tea",
+      "name": "Trà táo lê",
+      "subtitle": "Apple and Pear Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-tao-le.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-luu-nha-dam",
+      "category": "tea",
+      "name": "Trà lựu nha đam",
+      "subtitle": "Aloe Vera Pomegranate Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-luu-nha-dam.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-vai-hoa-hong",
+      "category": "tea",
+      "name": "Trà vải hoa hồng",
+      "subtitle": "Lychee Rose Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-vai-hoa-hong.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-oolong-kem-cheese",
+      "category": "tea",
+      "name": "Trà oolong kem cheese",
+      "subtitle": "Cheese Foam Oolong Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-oolong-kem-cheese.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-nhai-kem-cheese",
+      "category": "tea",
+      "name": "Trà nhài kem cheese",
+      "subtitle": "Cheese Foam Jasmine Tea",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/tra-nhai-kem-cheese.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "tra-thao-moc-duong-nau",
+      "category": "tea",
+      "name": "Trà thảo mộc đường nâu",
+      "subtitle": "Brown Sugar Herbal Tea",
+      "description": null,
+      "price": 60000,
+      "image": "/images/menu/tra-thao-moc-duong-nau.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "yuzu-tea",
+      "category": "tea",
+      "name": "Yuzu Tea",
+      "subtitle": null,
+      "description": {
+        "vi": "trà thanh mát cùng thanh yên yuzu, chua nhẹ dễ chịu",
+        "en": "light tea with yuzu citrus, gently tangy and calming"
+      },
+      "price": 59000,
+      "image": "/images/tra-buoi-yuzu.png",
+      "tags": ["mood"],
+      "sample": true
+    },
+    {
+      "id": "cold-brew-lychee-rose",
+      "category": "cold-brew",
+      "name": "Cold Brew Vải Hoa Hồng",
+      "subtitle": "Lychee Rose Cold Brew",
+      "description": null,
+      "price": 65000,
+      "image": "/images/coldbrewmo.png",
+      "imageTemp": true,
+      "tags": ["mood"],
+      "sample": false
+    },
+    {
+      "id": "cold-brew-mo",
+      "category": "cold-brew",
+      "name": "Cold Brew Mơ",
+      "subtitle": "Apricot Cold Brew",
+      "description": null,
+      "price": 65000,
+      "image": "/images/coldbrewmo.png",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "choco-dua",
+      "category": "chocolate",
+      "name": "Choco Dừa Hot/Cold",
+      "subtitle": "Coconut Chocolate Hot/Cold",
+      "description": null,
+      "price": 70000,
+      "image": "/images/chocodua.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "choco-dua-kem-cheese",
+      "category": "chocolate",
+      "name": "Choco Dừa Kem Cheese",
+      "subtitle": "Cheese Foam Coconut",
+      "description": null,
+      "price": 70000,
+      "image": "/images/menu/choco-dua-kem-cheese.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "dark-choco",
+      "category": "chocolate",
+      "name": "Dark Choco",
+      "subtitle": null,
+      "description": {
+        "vi": "sô-cô-la đen đậm vị cùng sữa tươi, nóng hoặc đá",
+        "en": "deep dark chocolate with fresh milk, hot or iced"
+      },
+      "price": 65000,
+      "image": "/images/menu/dark-choco.jpg",
+      "tags": ["mood"],
+      "sample": true
+    },
+    {
+      "id": "kombucha-dau-rung",
+      "category": "kombucha",
+      "name": "Kombucha Dâu Rừng",
+      "subtitle": "Tropical Strawberry Kombucha",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/kombucha-dau-rung.jpg",
+      "tags": ["must-try"],
+      "sample": false
+    },
+    {
+      "id": "kombucha-oi-hong",
+      "category": "kombucha",
+      "name": "Kombucha Ổi Hồng",
+      "subtitle": "Guava Kombucha",
+      "description": null,
+      "price": 65000,
+      "image": "/images/menu/kombucha-oi-hong.jpg",
+      "tags": [],
+      "sample": false
+    },
+    {
+      "id": "sourdough-cinnamon-bun",
+      "category": "bakes-brunch",
+      "name": "Sourdough Cinnamon Bun",
+      "subtitle": null,
+      "description": {
+        "vi": "bánh cuộn quế bột chua, mềm xốp, phủ kem phô mai",
+        "en": "soft sourdough cinnamon roll with cream cheese glaze"
+      },
+      "price": 55000,
+      "image": "/images/cinnamon.jpg",
+      "tags": ["signature", "best-seller"],
+      "sample": true,
+      "partner": "gardenkisses.bakeshop"
+    },
+    {
+      "id": "cheesecake",
+      "category": "bakes-brunch",
+      "name": "Cheesecake",
+      "subtitle": null,
+      "description": {
+        "vi": "cheesecake nướng mịn, béo vừa, đế bánh quy giòn",
+        "en": "creamy baked cheesecake on a crisp biscuit base"
+      },
+      "price": 65000,
+      "image": "/images/menu/cheesecake.jpg",
+      "tags": [],
+      "sample": true
+    },
+    {
+      "id": "avocado-toast",
+      "category": "bakes-brunch",
+      "name": "Avocado Sourdough Toast",
+      "subtitle": null,
+      "description": {
+        "vi": "bánh mì sourdough nướng, bơ dằm, trứng chần và rau mầm",
+        "en": "toasted sourdough, smashed avocado, poached egg and microgreens"
+      },
+      "price": 109000,
+      "image": "/images/menu/avocado-toast.jpg",
+      "tags": [],
+      "sample": true
+    },
+    {
+      "id": "eggs-benedict",
+      "category": "bakes-brunch",
+      "name": "Eggs Benedict",
+      "subtitle": null,
+      "description": {
+        "vi": "muffin nướng, thịt nguội, trứng chần và sốt hollandaise",
+        "en": "toasted muffin, ham, poached eggs and hollandaise"
+      },
+      "price": 129000,
+      "image": "/images/menu/eggs-benedict.jpg",
+      "tags": [],
+      "sample": true
+    },
+    {
+      "id": "garden-brunch-plate",
+      "category": "bakes-brunch",
+      "name": "Garden Brunch Plate",
+      "subtitle": null,
+      "description": {
+        "vi": "trứng bác, xúc xích, nấm áp chảo, salad và bánh mì nướng",
+        "en": "scrambled eggs, sausage, sautéed mushrooms, salad and toast"
+      },
+      "price": 139000,
+      "image": "/images/menu/garden-brunch-plate.jpg",
+      "tags": [],
+      "sample": true
+    },
+    {
+      "id": "croissant-sandwich",
+      "category": "bakes-brunch",
+      "name": "Croissant Sandwich",
+      "subtitle": null,
+      "description": {
+        "vi": "croissant bơ kẹp thịt nguội, phô mai và rau xanh",
+        "en": "butter croissant with ham, cheese and greens"
+      },
+      "price": 89000,
+      "image": "/images/menu/croissant-sandwich.jpg",
+      "tags": [],
+      "sample": true
+    }
+  ],
+  "ceremonial": {
+    "note": {
+      "vi": "matcha cập nhật theo tháng/theo vụ",
+      "en": "our matcha selection rotates by month and season"
+    },
+    "matchas": [
+      {
+        "id": "chiyo-no-shiro",
+        "name": "Chiyo no Shiro",
+        "producer": "Aoi Seicha",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "thơm mùi hạt rang, hậu vị hạt (nutty) khá rõ; độ béo và hậu vị hạt khá dày, phù hợp cho lựa chọn uống hàng ngày",
+          "en": "roasted-nut aroma with a clear nutty finish; a rich body that makes a good everyday choice"
+        },
+        "image": "/images/matcha/chiyo-no-shiro.png"
+      },
+      {
+        "id": "uji-iwai",
+        "name": "Uji Matcha (Iwai)",
+        "producer": "Shohokuen",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "màu xanh lục hơi ngả vàng, hương thơm hoa cỏ, ngọt dịu; vị trà chát nhẹ, note cacao rõ; vị béo nhẹ nhàng, hậu vị mềm mại, tinh tế",
+          "en": "green with a hint of yellow, floral-grassy and gently sweet; light astringency with clear cocoa notes; a soft body and delicate finish"
+        },
+        "image": "/images/matcha/uji-iwai.png"
+      },
+      {
+        "id": "uji-megumi",
+        "name": "Uji Matcha (Megumi)",
+        "producer": "Shohokuen",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "màu xanh đậm, có note vegetal; vị trà đậm không quá chát, hương thơm nồng nàn; vị béo nhẹ nhàng, creamy",
+          "en": "deep green with vegetal notes; bold without too much astringency, intensely fragrant; gently creamy"
+        },
+        "image": "/images/matcha/uji-megumi.png"
+      },
+      {
+        "id": "uji-matsu",
+        "name": "Uji Matcha (Matsu)",
+        "producer": "Shohokuen",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "màu xanh lục tươi, vị rong biển; vị trà đậm, mạnh, nổi bật vị đắng được cân bằng bởi hậu vị ngọt",
+          "en": "fresh green with seaweed notes; strong and bold, its bitterness balanced by a sweet finish"
+        },
+        "image": "/images/matcha/uji-matsu.png"
+      },
+      {
+        "id": "okumidori",
+        "name": "Okumidori",
+        "producer": "Shu Ha Ri Kyoto",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "vị trà đậm đà, hậu vị hạt nutty nhiều nhưng không bị ngấy (mùi vị hạnh nhân/óc chó); hậu ngọt êm dịu, hơi hoa quả, cảm giác thiên về fresh",
+          "en": "full-bodied with a generous nutty finish that never feels heavy (almond/walnut); a smooth, slightly fruity sweet aftertaste that leans fresh"
+        },
+        "image": "/images/matcha/okumidori.png"
+      },
+      {
+        "id": "matcha-jiko",
+        "name": "Matcha Jiko",
+        "producer": "Maruyasu",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "mùi thơm hơi ngọt cỏ cây hoa lá; vị trà đậm và đắng nhưng không chát; vị hạt bùi nhẹ và ngọt béo",
+          "en": "a sweet grassy-floral aroma; bold and bitter without astringency; lightly nutty, sweet and creamy"
+        },
+        "image": "/images/matcha/matcha-jiko.png"
+      },
+      {
+        "id": "matcha-chawa",
+        "name": "Matcha Chawa",
+        "producer": "Saijoen",
+        "options": ["latte", "usucha", "cold whisk"],
+        "notes": {
+          "vi": "hương thơm hoa cỏ, đậm đà vị trà, có chút hương rong biển; creamy và hậu ngọt nhẹ, béo nhẹ và đậm trà, cảm giác ngọt thanh êm ái",
+          "en": "floral-grassy aroma and rich tea flavour with a touch of seaweed; creamy with a light sweet finish, smooth and clean"
+        },
+        "image": "/images/matcha/matcha-chawa.png"
+      }
+    ],
+    "recommendations": [
+      {
+        "matchaId": "matcha-chawa",
+        "title": {
+          "vi": "lựa chọn phù hợp cho mọi ngày thường nhật",
+          "en": "the right pick for every ordinary day"
+        },
+        "points": [
+          {
+            "vi": "hương thơm hoa cỏ",
+            "en": "floral, grassy aroma"
+          },
+          {
+            "vi": "vị trà đậm đà, béo nhẹ, creamy",
+            "en": "rich tea, lightly creamy"
+          },
+          {
+            "vi": "hậu vị ngọt thanh êm ái",
+            "en": "a smooth, clean sweet finish"
+          }
+        ]
+      },
+      {
+        "matchaId": "okumidori",
+        "title": {
+          "vi": "dành cho tín đồ 'matcha nutty'",
+          "en": "for 'nutty matcha' lovers"
+        },
+        "points": [
+          {
+            "vi": "vị trà đậm đà, rõ hậu vị hạt nutty",
+            "en": "full-bodied with a clear nutty finish"
+          },
+          {
+            "vi": "mùi hạt hạnh nhân/óc chó",
+            "en": "almond / walnut notes"
+          },
+          {
+            "vi": "hậu ngọt êm dịu, khá fresh",
+            "en": "a smooth sweet finish, fairly fresh"
+          }
+        ]
+      }
+    ]
+  },
+  "paperMenu": [
+    {
+      "id": "menu-main",
+      "src": "/images/menu-main.png",
+      "width": 466,
+      "height": 328,
+      "alt": {
+        "vi": "Menu giấy day·in: cà phê, trà, cold brew, chocolate và kombucha",
+        "en": "day·in paper menu: coffee, tea, cold brew, chocolate and kombucha"
+      }
+    },
+    {
+      "id": "menu-matcha",
+      "src": "/images/menu-matcha.png",
+      "width": 467,
+      "height": 338,
+      "alt": {
+        "vi": "Menu giấy day·in: signature matcha, ceremonial grade và matcha daily menu",
+        "en": "day·in paper menu: signature matcha, ceremonial grade and the daily matcha menu"
+      }
+    },
+    {
+      "id": "menu-ceremonial",
+      "src": "/images/menu-ceremonial.png",
+      "width": 467,
+      "height": 657,
+      "alt": {
+        "vi": "Menu giấy day·in: các loại bột matcha ceremonial và gợi ý của quán",
+        "en": "day·in paper menu: ceremonial matcha powders and the house recommendations"
+      }
+    }
+  ]
+}

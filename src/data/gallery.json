@@ -1,0 +1,79 @@
+[
+  {
+    "type": "photo",
+    "id": "interior",
+    "src": "/images/goclamviec2.jpg",
+    "alt": {
+      "vi": "Không gian bên trong: dãy cửa sổ khung trắng nhìn ra cây xanh, đèn lồng giấy và tường xanh",
+      "en": "Inside: white-framed windows onto the trees, a paper lantern and green walls"
+    },
+    "width": 1440,
+    "height": 1799,
+    "panes": 2
+  },
+  {
+    "type": "quote",
+    "id": "q-window",
+    "text": {
+      "vi": "một ô cửa kính nhiều màu xanh, lọt thỏm giữa hương thơm của những trang sách",
+      "en": "a glass window full of green, tucked between the scent of book pages"
+    }
+  },
+  {
+    "type": "photo",
+    "id": "mood-mural",
+    "src": "/images/main.png",
+    "alt": {
+      "vi": "Bức tường xanh của day·in với logo, câu \"Enjoy your today's mood\" và các nhân vật tâm trạng cùng đồ uống",
+      "en": "The green day·in wall with the logo, \"Enjoy your today's mood\" and mood characters with their drinks"
+    },
+    "width": 823,
+    "height": 362,
+    "panes": 1
+  },
+  {
+    "type": "photo",
+    "id": "work-window",
+    "src": "/images/goclamviec1-crop.jpg",
+    "alt": {
+      "vi": "Một vị khách làm việc bên ô cửa sổ khung trắng nhìn ra hàng cây",
+      "en": "A guest working by a white-framed window looking out on the trees"
+    },
+    "width": 1080,
+    "height": 1100,
+    "panes": 1
+  },
+  {
+    "type": "photo",
+    "id": "storefront",
+    "src": "/images/mattien.jpg",
+    "alt": {
+      "vi": "Mặt tiền xanh của day·in nhìn qua tán lá",
+      "en": "The green day·in storefront seen through the leaves"
+    },
+    "width": 2048,
+    "height": 1366,
+    "panes": 2
+  },
+  {
+    "type": "quote",
+    "id": "q-day",
+    "text": {
+      "vi": "ở đây, một ngày thường nhật cũng có thể thật bình yên",
+      "en": "here, even an ordinary day can feel peaceful"
+    },
+    "sample": true
+  },
+  {
+    "type": "photo",
+    "id": "bookshelf",
+    "src": "/images/gockesach.png",
+    "alt": {
+      "vi": "Góc kệ sách gỗ với những ô kính nhìn ra cây xanh",
+      "en": "Wooden bookshelf corner with glass panels framing greenery"
+    },
+    "width": 705,
+    "height": 374,
+    "panes": 1
+  }
+]

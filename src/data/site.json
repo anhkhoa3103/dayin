@@ -1,0 +1,41 @@
+{
+  "name": "day·in cafe & brunch",
+  "slogan": { "vi": "enjoy your today's mood", "en": "enjoy your today's mood" },
+  "subline": {
+    "vi": "whatever your mood, the drink is here for you",
+    "en": "whatever your mood, the drink is here for you"
+  },
+  "bio": {
+    "vi": "quán cafe màu xanh lá để bạn tận hưởng một ngày thường nhật, thật bình yên",
+    "en": "a little green café for a calm, ordinary day"
+  },
+  "address": "Đ. Tôn Dật Tiên, Khu đô thị Phú Mỹ Hưng, Tân Hưng, Hồ Chí Minh 700000, Việt Nam",
+  "wayfinding": {
+    "vi": "Tầng trệt chung cư Garden Court, mặt tiền xanh lá có mái hiên kem",
+    "en": "Ground floor of Garden Court, look for the green front with cream awnings"
+  },
+  "lat": 10.723054,
+  "lng": 106.7157649,
+  "hours": { "open": "07:00", "close": "22:00", "days": "Mo-Su" },
+  "phone": "0904 108 896",
+  "zalo": "0904108896",
+  "phoneAlt": "0335 415 988",
+  "social": {
+    "instagram": "https://www.instagram.com/dayincafe/",
+    "tiktok": "https://www.tiktok.com/@dayincafe",
+    "threads": "https://www.threads.com/@dayincafe",
+    "facebook": "https://www.facebook.com/profile.php?id=61565016307224"
+  },
+  "servesCuisine": ["Coffee", "Matcha", "Brunch", "Bakery"],
+  "amenities": [
+    "wifi",
+    "o-dien",
+    "ban-rong",
+    "sofa",
+    "ke-sach",
+    "board-game",
+    "van-phong-pham",
+    "ngoi-ngoai-troi"
+  ],
+  "showPartnerCredit": false
+}

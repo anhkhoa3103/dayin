@@ -1,0 +1,77 @@
+[
+  {
+    "id": "happy",
+    "label": {
+      "vi": "Vui",
+      "en": "Happy"
+    },
+    "drinkId": "mixnut-coffee",
+    "icon": "Smile",
+    "image": "/images/moods/happy.png",
+    "line": {
+      "vi": "hôm nay vui ghê? thêm một ly mixnut coffee béo bùi cho trọn vị nhé",
+      "en": "feeling good today? a nutty mixnut coffee to keep it going"
+    },
+    "sample": true
+  },
+  {
+    "id": "excited",
+    "label": {
+      "vi": "Phấn khích",
+      "en": "Excited"
+    },
+    "drinkId": "cold-brew-lychee-rose",
+    "icon": "PartyPopper",
+    "image": "/images/moods/excited.png",
+    "line": {
+      "vi": "đang hào hứng? cold brew vải hoa hồng mát lạnh, thơm thơm cho ngày rực rỡ",
+      "en": "all fired up? an icy lychee rose cold brew for a bright day"
+    },
+    "sample": true
+  },
+  {
+    "id": "sad",
+    "label": {
+      "vi": "Buồn",
+      "en": "Sad"
+    },
+    "drinkId": "matcha-latte",
+    "icon": "CloudRain",
+    "image": "/images/moods/sad.png",
+    "line": {
+      "vi": "hôm nay hơi buồn? một ly matcha latte êm êm nhé",
+      "en": "a little blue today? let a soft matcha latte keep you company"
+    },
+    "sample": true
+  },
+  {
+    "id": "anxious",
+    "label": {
+      "vi": "Lo lắng",
+      "en": "Anxious"
+    },
+    "drinkId": "yuzu-tea",
+    "icon": "Wind",
+    "image": "/images/moods/anxious.png",
+    "line": {
+      "vi": "đang lo lắng? hít một hơi thật sâu, trà yuzu thanh nhẹ đây rồi",
+      "en": "feeling uneasy? take a deep breath, a gentle yuzu tea is here"
+    },
+    "sample": true
+  },
+  {
+    "id": "angry",
+    "label": {
+      "vi": "Bực bội",
+      "en": "Angry"
+    },
+    "drinkId": "dark-choco",
+    "icon": "Flame",
+    "image": "/images/moods/angry.png",
+    "line": {
+      "vi": "hơi bực mình chút? để dark choco đậm đà làm dịu lại nha",
+      "en": "a bit annoyed? let a rich dark choco cool things down"
+    },
+    "sample": true
+  }
+]
