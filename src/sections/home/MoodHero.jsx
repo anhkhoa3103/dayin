@@ -30,7 +30,7 @@ export default function MoodHero({ site, moods, items }) {
   return (
     <section
       aria-labelledby="hero-title"
-      className="on-green relative isolate flex min-h-[100svh] items-center overflow-hidden bg-dayin-green pb-16 pt-28 text-dayin-cream md:pb-20 md:pt-32"
+      className="on-green relative isolate flex min-h-[100svh] items-center overflow-hidden bg-dayin-green pb-12 pt-24 text-dayin-cream sm:pb-16 sm:pt-28 md:pb-20 md:pt-32"
     >
       {hasAsset(IMAGES.mural) && (
         <div aria-hidden="true" className="absolute inset-0 -z-20 opacity-30">
@@ -44,7 +44,7 @@ export default function MoodHero({ site, moods, items }) {
       />
 
       {ready && (
-        <Container className="grid items-center gap-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
+        <Container className="grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,21rem)] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] xl:gap-16">
           <div>
             <p className="text-sm font-medium lowercase text-dayin-lantern md:text-base">
               {t('common.eyebrow')}
@@ -52,10 +52,10 @@ export default function MoodHero({ site, moods, items }) {
             <h1 id="hero-title" className="mt-3 text-h1 text-dayin-cream">
               {pick(site.slogan, lang)}
             </h1>
-            <p className="mt-4 text-lg italic md:text-xl">{pick(site.subline, lang)}</p>
+            <p className="mt-3 text-lg italic sm:mt-4 md:text-xl">{pick(site.subline, lang)}</p>
             <p className="mt-2 max-w-xl text-base">{pick(site.bio, lang)}</p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-8">
               <Button to={ROUTES.menu}>{t('hero.viewMenu')}</Button>
               <Button
                 href={directionsUrl(site.lat, site.lng)}
@@ -67,11 +67,14 @@ export default function MoodHero({ site, moods, items }) {
             </div>
             <OpenStatusBadge hours={site.hours} className="mt-5 ring-1 ring-dayin-cream/30" />
 
-            <div className="mt-12 border-t border-dayin-cream/20 pt-8">
+            <div className="mt-8 border-t border-dayin-cream/20 pt-6 sm:mt-12 sm:pt-8">
               <p className="text-sm font-medium lowercase text-dayin-lantern">
                 {t('mood.eyebrow')}
               </p>
-              <h2 id="mood-title" className="mb-5 mt-1 text-2xl text-dayin-cream md:text-3xl">
+              <h2
+                id="mood-title"
+                className="mb-4 mt-1 text-2xl text-dayin-cream sm:mb-5 md:text-3xl"
+              >
                 {t('mood.title')}
               </h2>
               <MoodPicker moods={moods} value={mood.id} onChange={setMoodId} />

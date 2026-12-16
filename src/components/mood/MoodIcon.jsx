@@ -9,6 +9,8 @@ const sizes = {
   sm: { box: 'h-12 w-12', icon: 'h-6 w-6' },
   md: { box: 'h-16 w-16', icon: 'h-8 w-8' },
   lg: { box: 'h-28 w-28', icon: 'h-14 w-14' },
+  // Grows with the viewport: compact on phones, md-sized from the md breakpoint.
+  fluid: { box: 'h-9 w-9 sm:h-14 sm:w-14 md:h-16 md:w-16', icon: 'h-6 w-6 md:h-8 md:w-8' },
 };
 
 /**

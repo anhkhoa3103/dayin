@@ -330,7 +330,7 @@
         "en": "coffee with roasted mixed-nut milk, rich and nutty"
       },
       "price": 65000,
-      "image": "/images/mixnut.png",
+      "image": "/images/drinks/mixnut-coffee.jpg",
       "tags": ["mood"],
       "sample": true
     },
@@ -432,7 +432,7 @@
         "en": "light tea with yuzu citrus, gently tangy and calming"
       },
       "price": 59000,
-      "image": "/images/tra-buoi-yuzu.png",
+      "image": "/images/drinks/yuzu-tea.jpg",
       "tags": ["mood"],
       "sample": true
     },
@@ -443,7 +443,7 @@
       "subtitle": "Lychee Rose Cold Brew",
       "description": null,
       "price": 65000,
-      "image": "/images/coldbrewmo.png",
+      "image": "/images/drinks/cold-brew-mo.jpg",
       "imageTemp": true,
       "tags": ["mood"],
       "sample": false
@@ -455,7 +455,7 @@
       "subtitle": "Apricot Cold Brew",
       "description": null,
       "price": 65000,
-      "image": "/images/coldbrewmo.png",
+      "image": "/images/drinks/cold-brew-mo.jpg",
       "tags": ["must-try"],
       "sample": false
     },
@@ -491,7 +491,7 @@
         "en": "deep dark chocolate with fresh milk, hot or iced"
       },
       "price": 65000,
-      "image": "/images/menu/dark-choco.jpg",
+      "image": "/images/drinks/dark-choco.jpg",
       "tags": ["mood"],
       "sample": true
     },

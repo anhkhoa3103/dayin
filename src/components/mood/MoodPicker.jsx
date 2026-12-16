@@ -5,7 +5,8 @@ import MoodIcon from './MoodIcon';
 
 /**
  * Radiogroup of moods with roving tabindex.
- * Arrow keys move + select, Home/End jump. Horizontal scroll-snap on mobile.
+ * Arrow keys move + select, Home/End jump. Phones: a 5-column grid that always fits;
+ * from md: a wrapping row of fixed-width buttons.
  * `align`: "start" | "center" (from md up).
  */
 export default function MoodPicker({ moods, value, onChange, align = 'start' }) {
@@ -40,7 +41,7 @@ export default function MoodPicker({ moods, value, onChange, align = 'start' }) 
     <div
       role="radiogroup"
       aria-label={t('mood.groupLabel')}
-      className={`-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 md:mx-0 md:flex-wrap md:overflow-visible md:px-0 ${
+      className={`grid grid-cols-5 gap-1.5 sm:gap-3 md:flex md:flex-wrap ${
         align === 'center' ? 'md:justify-center' : ''
       }`}
     >
@@ -58,7 +59,7 @@ export default function MoodPicker({ moods, value, onChange, align = 'start' }) 
             tabIndex={checked ? 0 : -1}
             onClick={() => onChange(m.id)}
             onKeyDown={onKeyDown}
-            className={`group flex w-24 shrink-0 snap-center flex-col items-center gap-2 rounded-2xl border-2 px-2 py-3 transition-[box-shadow,border-color,background-color] duration-300 md:w-[6.5rem] ${
+            className={`group flex min-w-0 flex-col items-center gap-1.5 rounded-xl border-2 px-0.5 py-2.5 transition-[box-shadow,border-color,background-color] duration-300 sm:gap-2 md:w-[6.5rem] md:rounded-2xl md:px-2 md:py-3 lg:w-24 xl:w-[6.5rem] ${
               checked
                 ? 'border-dayin-lantern bg-dayin-cream/10 shadow-lantern'
                 : 'border-dayin-cream/25 hover:border-dayin-cream/60'
@@ -67,10 +68,12 @@ export default function MoodPicker({ moods, value, onChange, align = 'start' }) 
             <MoodIcon
               icon={m.icon}
               src={m.image}
-              size="md"
+              size="fluid"
               className="ring-2 ring-dayin-cream/40"
             />
-            <span className="font-heading font-bold text-dayin-cream">{pick(m.label, lang)}</span>
+            <span className="text-center font-heading text-[0.6875rem] font-bold leading-tight text-dayin-cream [overflow-wrap:anywhere] sm:text-sm md:text-base">
+              {pick(m.label, lang)}
+            </span>
           </button>
         );
       })}

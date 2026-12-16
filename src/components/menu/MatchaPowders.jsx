@@ -45,13 +45,16 @@ export default function MatchaPowders({ ceremonial, headingLevel = 'h3' }) {
 
       <ul
         aria-labelledby="matcha-powders-title"
-        className="-mx-6 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 md:-mx-10 md:px-10 lg:mx-0 lg:grid lg:grid-cols-7 lg:overflow-visible lg:px-0 lg:pb-0"
+        className="-mx-6 mt-8 flex snap-x snap-mandatory scroll-px-6 gap-4 overflow-x-auto px-6 pb-2 md:-mx-10 md:scroll-px-10 md:px-10 lg:mx-0 lg:grid lg:grid-cols-7 lg:overflow-visible lg:px-0 lg:pb-0"
       >
         {ceremonial.matchas.map((m) => (
           <li key={m.id} className="w-40 shrink-0 snap-start lg:w-auto">
-            <article className="relative flex h-full flex-col items-center rounded-window bg-dayin-tile px-3 pb-4 pt-5 text-center text-dayin-ink shadow-window">
+            <article className="relative flex h-full flex-col items-center rounded-window bg-dayin-tile px-3 pb-4 pt-9 text-center text-dayin-ink shadow-window">
               {recommended.has(m.id) && (
-                <Badge variant="must-try" className="absolute -top-2.5 left-1/2 -translate-x-1/2">
+                <Badge
+                  variant="must-try"
+                  className="absolute left-1/2 top-2.5 -translate-x-1/2 whitespace-nowrap"
+                >
                   {t('badge.must-try')}
                 </Badge>
               )}

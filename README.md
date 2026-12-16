@@ -96,7 +96,9 @@ Chỉ cần sửa thân hàm trong `src/services/*.js` (đang `Promise.resolve(j
 | `mattien.jpg` | Ghé quán (Home + trang Visit), gallery |
 | `logo-dayin.png` | Logo (header, hero, footer, drawer). Tách từ `logo.jpg`: chỉ giữ wordmark màu kem, nền trong suốt, 792×296. File `logo.jpg` gốc vẫn giữ |
 
-Ảnh món đặt cùng thư mục và khai báo ở trường `image` trong `menu.json`: `matchalatte.jpg`, `matchastrawberry.jpg`, `matchacaramel.jpg`, `matchaclearcoco.jpg`, `mixnut.png`, `coldbrewmo.png`, `tra-buoi-yuzu.png` (đổi tên từ `tra buoi yuyu.png` để bỏ dấu cách), `chocodua.jpg`, `cinnamon.jpg`.
+Ảnh 5 ly theo mood nằm ở `public/images/drinks/` (`mixnut-coffee`, `cold-brew-mo`, `yuzu-tea`, `dark-choco`; ly thứ năm là `public/images/matchalatte.jpg`): bản 720×900 (4:5, JPEG) xuất từ ảnh quán gửi `mixnut.png`, `coldbrewmo.webp`, `tra-yuzu.webp`, `darkchoco.png`. Thẻ gợi ý theo mood dùng khung 4:5.
+
+Ảnh món đặt cùng thư mục và khai báo ở trường `image` trong `menu.json`: `matchalatte.jpg`, `matchastrawberry.jpg`, `matchacaramel.jpg`, `matchaclearcoco.jpg`, `chocodua.jpg`, `cinnamon.jpg`.
 
 Menu giấy (trường `paperMenu` trong `menu.json`, hiện ở trang `/menu`, bấm để phóng to): `menu-main.png`, `menu-matcha.png`, `menu-ceremonial.png` (đổi tên từ `main menu.png`, `menu matcha.png`, `menu bot matcha.png`). Ảnh chỉ rộng khoảng 466px nên chữ hơi nhỏ khi phóng to; có bản scan/PDF lớn hơn thì thay vào cùng tên và sửa `width`/`height`.
 
@@ -117,10 +119,9 @@ Món chưa có ảnh đang chừa sẵn đường dẫn `public/images/menu/<id>
 - [ ] Logo SVG `public/images/logo-dayin.svg` (nét sắc hơn PNG; component tự ưu tiên SVG khi có)
 - [ ] Ảnh quầy bar gạch thẻ (nếu muốn thêm vào gallery)
 - [ ] Line-art mood bản gốc (SVG, nét sắc hơn bản cắt từ ảnh chụp tường) + một hình "lạc đường" cho 404 nếu có
-- [ ] 7 ảnh món chưa có (bánh/brunch và Dark Choco): `public/images/menu/{dark-choco, cheesecake, avocado-toast, eggs-benedict, garden-brunch-plate, croissant-sandwich}.jpg`. Các món trên menu giấy chưa có ảnh chỉ hiện dạng chữ, không cần ảnh. Đặt ảnh đúng `/images/menu/<id>.jpg` là tự hiện.
-- [ ] Ảnh thật cho Cold Brew Vải Hoa Hồng (đang **mượn tạm** `coldbrewmo.png`, có `"imageTemp": true`).
+- [ ] 5 ảnh món chưa có (bánh/brunch): `public/images/menu/{cheesecake, avocado-toast, eggs-benedict, garden-brunch-plate, croissant-sandwich}.jpg`. Các món trên menu giấy chưa có ảnh chỉ hiện dạng chữ, không cần ảnh. Đặt ảnh đúng `/images/menu/<id>.jpg` là tự hiện.
+- [ ] Ảnh thật cho Cold Brew Vải Hoa Hồng (đang **mượn tạm** ảnh Cold Brew Mơ `drinks/cold-brew-mo.jpg`, có `"imageTemp": true`).
 - [ ] `matchacaramel.jpg` hiện không dùng: Matcha Caramel không có trên menu giấy nên đã bỏ khỏi menu.
-- [ ] Ảnh lớn hơn cho các món đang chỉ ~200px (`mixnut.png`, `coldbrewmo.png`, `tra-buoi-yuzu.png`)
 - [ ] Menu và giá thật
 
 ## Giả định
@@ -133,7 +134,7 @@ Món chưa có ảnh đang chừa sẵn đường dẫn `public/images/menu/<id>
 6. **Timeline "Một ngày ở day·in":** món gợi ý của từng mốc nằm trong `src/constants/timeline.js` (7:00 Mixnut Coffee, 10:00 Avocado Toast, 14:00 Matcha Latte, 19:00 Yuzu Tea, 22:00 Cinnamon Bun).
 7. **Trang Menu dựng từ menu giấy:** toàn bộ món, giá, mô tả và 7 loại matcha ceremonial được chép lại từ 3 ảnh menu giấy (đọc từ ảnh độ phân giải thấp, nên cần quán soát lại chính tả và giá). Bộ lọc trên trang Menu đã bỏ. Link `/menu?mood=…` từ trang chủ vẫn hoạt động: trang tự cuộn tới món gợi ý và tô nổi dòng đó. "Caramel Machiato" trên menu giấy được ghi đúng chính tả là "Caramel Macchiato". Ceremonial: dùng danh sách 4 món (Koicha, Usucha, Coldwhisk, Matcha Latte) của trang Signature Matcha; trang Ceremonial Matcha chỉ in 3 món.
 7b. **Thay đổi so với spec:** Matcha Biscoff, Matcha Caramel và Cold Brew (thường) không có trên menu giấy nên đã bỏ; Matcha Strawberry = "Matcha Dâu" trên menu giấy. Món sáng 7:00 trong timeline đổi từ Mixnut Coffee sang Day In Special.
-8. **Ảnh do quán gửi:** `main.png` (823×362) quá nhỏ để làm hero toàn màn hình nên dùng trong section Mood Menu. Hero dùng `goclamviec2.jpg`. Ba ảnh chưa rõ là món nào được thêm thành **món mới, mẫu**: `chocodua.jpg` → "Choco Dừa", `coldbrewmo.png` → "Cold Brew Mơ", `matchaclearcoco.jpg` → "Matcha Clear Coco" (tên, mô tả, giá do dev đặt, `sample: true`). Dark Choco và Cold Brew Lychee Rose (món theo mood) vẫn chưa có ảnh. Nếu `chocodua.jpg` chính là Dark Choco thì chỉ cần chuyển đường dẫn sang món `dark-choco` và xoá món `choco-dua`.
+8. **Ảnh do quán gửi:** `main.png` (823×362) quá nhỏ để làm hero toàn màn hình nên dùng trong section Mood Menu. Hero dùng `goclamviec2.jpg`. Ba ảnh chưa rõ là món nào được thêm thành **món mới, mẫu**: `chocodua.jpg` → "Choco Dừa", `coldbrewmo.png` (nay là `coldbrewmo.webp` → `drinks/cold-brew-mo.jpg`) → "Cold Brew Mơ", `matchaclearcoco.jpg` → "Matcha Clear Coco" (tên, mô tả, giá do dev đặt, `sample: true`). Nếu `chocodua.jpg` chính là Dark Choco thì chỉ cần chuyển đường dẫn sang món `dark-choco` và xoá món `choco-dua`.
 9. **Giá hiển thị:** `65.000đ` (vi) và `65,000₫` (en).
 10. **Favicon:** `public/favicon.svg` là biểu tượng lá đơn giản trên nền green, không phải logo. Có thể thay bằng logo khi có SVG.
 11. **Trang `/styleguide`:** chữ trên trang viết thẳng trong code (không qua i18n) vì là trang nội bộ. Trang có `noindex` và bị chặn trong `robots.txt`.
